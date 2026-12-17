@@ -1,0 +1,7 @@
+/home/hatch/workspace/paper-env/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+A {'Sample': 1.4, 'DiagLoad': 1.4, 'Shrinkage': 1.4, 'FB': 0.7, 'ESPRIT': 29.38, 'OMP': 0.76, 'CovComp': 1.4}
+B {'Sample': 33.31, 'DiagLoad': 33.31, 'Shrinkage': 33.31, 'FB': 4.73, 'ESPRIT': 29.93, 'OMP': 0.81, 'CovComp': 33.3}
+C {'Sample': 0.71, 'DiagLoad': 0.71, 'Shrinkage': 0.71, 'FB': 0.6, 'ESPRIT': 30.21, 'OMP': 0.69, 'CovComp': 0.66}
+runtime ms 0.9534406661987305
+saved results.json
